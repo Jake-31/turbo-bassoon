@@ -1,4 +1,4 @@
 # turbo-bassoon
 Hello
-Hi
-print("Hello, World!")
+
+I am cuurently studying Cyber Security at Leeds Beckett University.
