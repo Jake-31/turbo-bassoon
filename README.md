@@ -1,4 +1,4 @@
 # turbo-bassoon
 Hello
 
-I am cuurently studying Cyber Security at Leeds Beckett University.
+I am currently studying Cyber Security at Leeds Beckett University.
